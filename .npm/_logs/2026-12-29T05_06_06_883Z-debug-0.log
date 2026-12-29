@@ -1,0 +1,343 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.9.9
+2 info using node@v22.24.0
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ubuntu/.npmrc
+5 silly config load:file:/usr/etc/npmrc
+6 verbose title npm install
+7 verbose argv "install" "--omit" "dev"
+8 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2026-12-29T05_06_06_883Z-
+9 verbose logfile /home/ubuntu/.npm/_logs/2026-12-29T05_06_06_883Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:511705088 maxSize:127926272 maxEntrySize:63963136
+12 silly idealTree buildDeps
+13 silly reify moves {}
+14 http fetch GET 200 https://registry.npmjs.org/npm 134ms
+15 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/aix-ppc64' ]
+16 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/android-arm' ]
+17 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/android-arm64' ]
+18 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/android-x64' ]
+19 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/darwin-arm64' ]
+20 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/darwin-x64' ]
+21 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/freebsd-arm64' ]
+22 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/freebsd-x64' ]
+23 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-arm' ]
+24 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-arm64' ]
+25 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-ia32' ]
+26 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-loong64' ]
+27 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-mips64el' ]
+28 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-ppc64' ]
+29 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-riscv64' ]
+30 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-s390x' ]
+31 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/linux-x64' ]
+32 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/netbsd-arm64' ]
+33 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/netbsd-x64' ]
+34 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/openbsd-arm64' ]
+35 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/openbsd-x64' ]
+36 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/openharmony-arm64' ]
+37 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/sunos-x64' ]
+38 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/win32-arm64' ]
+39 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/win32-ia32' ]
+40 silly reify mark deleted [ '/home/ubuntu/node_modules/@esbuild/win32-x64' ]
+41 silly reify mark deleted [ '/home/ubuntu/node_modules/@types/node' ]
+42 silly reify mark deleted [
+42 silly reify   '/home/ubuntu/node_modules/esbuild',
+42 silly reify   '/home/ubuntu/node_modules/.bin/esbuild'
+42 silly reify ]
+43 silly reify mark deleted [ '/home/ubuntu/node_modules/fsevents' ]
+44 silly reify mark deleted [
+44 silly reify   '/home/ubuntu/node_modules/tsx',
+44 silly reify   '/home/ubuntu/node_modules/.bin/tsx'
+44 silly reify ]
+45 silly reify mark deleted [
+45 silly reify   '/home/ubuntu/node_modules/typescript',
+45 silly reify   '/home/ubuntu/node_modules/.bin/tsc',
+45 silly reify   '/home/ubuntu/node_modules/.bin/tsserver'
+45 silly reify ]
+46 silly reify mark deleted [ '/home/ubuntu/node_modules/undici-types' ]
+47 silly audit bulk request {
+47 silly audit   '@fastify/ajv-compiler': [ '4.0.9' ],
+47 silly audit   '@fastify/deepmerge': [ '3.2.4' ],
+47 silly audit   '@fastify/error': [ '4.3.0' ],
+47 silly audit   '@fastify/fast-json-stringify-compiler': [ '5.2.0' ],
+47 silly audit   '@fastify/forwarded': [ '3.1.2' ],
+47 silly audit   '@fastify/merge-json-schemas': [ '0.2.2' ],
+47 silly audit   '@fastify/proxy-addr': [ '5.1.3' ],
+47 silly audit   '@pinojs/redact': [ '0.4.0' ],
+47 silly audit   'abstract-logging': [ '2.0.1' ],
+47 silly audit   ajv: [ '8.21.0' ],
+47 silly audit   'ajv-formats': [ '3.0.1' ],
+47 silly audit   'fast-uri': [ '3.1.9', '4.2.4' ],
+47 silly audit   'atomic-sleep': [ '1.0.0' ],
+47 silly audit   avvio: [ '9.3.1' ],
+47 silly audit   cookie: [ '2.0.2' ],
+47 silly audit   dequal: [ '2.0.3' ],
+47 silly audit   'fast-decode-uri-component': [ '1.0.1' ],
+47 silly audit   'fast-deep-equal': [ '3.1.5' ],
+47 silly audit   'fast-json-stringify': [ '7.4.3' ],
+47 silly audit   'fast-querystring': [ '1.1.2' ],
+47 silly audit   fastify: [ '5.12.10' ],
+47 silly audit   fastq: [ '1.20.5' ],
+47 silly audit   'find-my-way': [ '9.11.0' ],
+47 silly audit   'ipaddr.js': [ '2.5.0' ],
+47 silly audit   'json-schema-ref-resolver': [ '3.0.1' ],
+47 silly audit   'json-schema-traverse': [ '1.0.0' ],
+47 silly audit   'light-my-request': [ '6.8.4' ],
+47 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+47 silly audit   pino: [ '10.4.0' ],
+47 silly audit   'pino-abstract-transport': [ '3.0.0' ],
+47 silly audit   'pino-std-serializers': [ '7.1.0' ],
+47 silly audit   'process-warning': [ '5.1.1' ],
+47 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+47 silly audit   'real-require': [ '1.0.0' ],
+47 silly audit   'require-from-string': [ '2.0.2' ],
+47 silly audit   ret: [ '0.5.1' ],
+47 silly audit   reusify: [ '1.1.0' ],
+47 silly audit   rfdc: [ '1.4.1' ],
+47 silly audit   'safe-regex2': [ '5.1.2' ],
+47 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+47 silly audit   'secure-json-parse': [ '4.1.1' ],
+47 silly audit   semver: [ '7.8.6' ],
+47 silly audit   'set-cookie-parser': [ '4.1.1' ],
+47 silly audit   'sonic-boom': [ '4.2.1' ],
+47 silly audit   split2: [ '4.2.0' ],
+47 silly audit   'thread-stream': [ '4.2.1' ],
+47 silly audit   'toad-cache': [ '3.7.4' ]
+47 silly audit }
+48 http cache toad-cache@https://registry.npmjs.org/toad-cache/-/toad-cache-3.7.4.tgz 0ms (cache hit)
+49 http cache thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz 0ms (cache hit)
+50 http cache split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 0ms (cache hit)
+51 http cache sonic-boom@https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 0ms (cache hit)
+52 http cache set-cookie-parser@https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-4.1.1.tgz 0ms (cache hit)
+53 http cache semver@https://registry.npmjs.org/semver/-/semver-7.8.6.tgz 0ms (cache hit)
+54 http cache secure-json-parse@https://registry.npmjs.org/secure-json-parse/-/secure-json-parse-4.1.1.tgz 0ms (cache hit)
+55 http cache safe-stable-stringify@https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 0ms (cache hit)
+56 http cache safe-regex2@https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.2.tgz 0ms (cache hit)
+57 http cache rfdc@https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz 0ms (cache hit)
+58 http cache reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 0ms (cache hit)
+59 http cache ret@https://registry.npmjs.org/ret/-/ret-0.5.1.tgz 0ms (cache hit)
+60 http cache require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 0ms (cache hit)
+61 http cache real-require@https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz 0ms (cache hit)
+62 http cache quick-format-unescaped@https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 0ms (cache hit)
+63 http cache process-warning@https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz 0ms (cache hit)
+64 http cache pino-std-serializers@https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 0ms (cache hit)
+65 http cache pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz 0ms (cache hit)
+66 http cache pino@https://registry.npmjs.org/pino/-/pino-10.4.0.tgz 0ms (cache hit)
+67 http cache on-exit-leak-free@https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 0ms (cache hit)
+68 http cache light-my-request@https://registry.npmjs.org/light-my-request/-/light-my-request-6.8.4.tgz 0ms (cache hit)
+69 http cache json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 0ms (cache hit)
+70 http cache json-schema-ref-resolver@https://registry.npmjs.org/json-schema-ref-resolver/-/json-schema-ref-resolver-3.0.1.tgz 0ms (cache hit)
+71 http cache ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.5.0.tgz 0ms (cache hit)
+72 http cache find-my-way@https://registry.npmjs.org/find-my-way/-/find-my-way-9.11.0.tgz 0ms (cache hit)
+73 http cache fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.5.tgz 0ms (cache hit)
+74 http cache fastify@https://registry.npmjs.org/fastify/-/fastify-5.12.10.tgz 0ms (cache hit)
+75 http cache fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-4.2.4.tgz 0ms (cache hit)
+76 http cache fast-querystring@https://registry.npmjs.org/fast-querystring/-/fast-querystring-1.1.2.tgz 0ms (cache hit)
+77 http cache fast-json-stringify@https://registry.npmjs.org/fast-json-stringify/-/fast-json-stringify-7.4.3.tgz 0ms (cache hit)
+78 http cache fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz 0ms (cache hit)
+79 http cache fast-decode-uri-component@https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz 0ms (cache hit)
+80 http cache dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 0ms (cache hit)
+81 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-2.0.2.tgz 0ms (cache hit)
+82 http cache avvio@https://registry.npmjs.org/avvio/-/avvio-9.3.1.tgz 0ms (cache hit)
+83 http cache atomic-sleep@https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 0ms (cache hit)
+84 http cache ajv-formats@https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz 0ms (cache hit)
+85 http cache ajv@https://registry.npmjs.org/ajv/-/ajv-8.21.0.tgz 0ms (cache hit)
+86 http cache abstract-logging@https://registry.npmjs.org/abstract-logging/-/abstract-logging-2.0.1.tgz 0ms (cache hit)
+87 http cache @pinojs/redact@https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz 0ms (cache hit)
+88 http cache @fastify/proxy-addr@https://registry.npmjs.org/@fastify/proxy-addr/-/proxy-addr-5.1.3.tgz 0ms (cache hit)
+89 http cache @fastify/merge-json-schemas@https://registry.npmjs.org/@fastify/merge-json-schemas/-/merge-json-schemas-0.2.2.tgz 0ms (cache hit)
+90 http cache @fastify/forwarded@https://registry.npmjs.org/@fastify/forwarded/-/forwarded-3.1.2.tgz 0ms (cache hit)
+91 http cache @fastify/fast-json-stringify-compiler@https://registry.npmjs.org/@fastify/fast-json-stringify-compiler/-/fast-json-stringify-compiler-5.2.0.tgz 0ms (cache hit)
+92 http cache @fastify/error@https://registry.npmjs.org/@fastify/error/-/error-4.3.0.tgz 0ms (cache hit)
+93 http cache @fastify/deepmerge@https://registry.npmjs.org/@fastify/deepmerge/-/deepmerge-3.2.4.tgz 0ms (cache hit)
+94 http cache @fastify/ajv-compiler@https://registry.npmjs.org/@fastify/ajv-compiler/-/ajv-compiler-4.0.9.tgz 0ms (cache hit)
+95 http cache fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz 0ms (cache hit)
+96 silly tarball no local data for toad-cache@https://registry.npmjs.org/toad-cache/-/toad-cache-3.7.4.tgz. Extracting by manifest.
+97 silly tarball no local data for thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz. Extracting by manifest.
+98 silly tarball no local data for split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz. Extracting by manifest.
+99 silly tarball no local data for sonic-boom@https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz. Extracting by manifest.
+100 silly tarball no local data for set-cookie-parser@https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-4.1.1.tgz. Extracting by manifest.
+101 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.8.6.tgz. Extracting by manifest.
+102 silly tarball no local data for secure-json-parse@https://registry.npmjs.org/secure-json-parse/-/secure-json-parse-4.1.1.tgz. Extracting by manifest.
+103 silly tarball no local data for safe-stable-stringify@https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz. Extracting by manifest.
+104 silly tarball no local data for safe-regex2@https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.2.tgz. Extracting by manifest.
+105 silly tarball no local data for rfdc@https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz. Extracting by manifest.
+106 silly tarball no local data for reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz. Extracting by manifest.
+107 silly tarball no local data for ret@https://registry.npmjs.org/ret/-/ret-0.5.1.tgz. Extracting by manifest.
+108 silly tarball no local data for require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz. Extracting by manifest.
+109 silly tarball no local data for real-require@https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz. Extracting by manifest.
+110 silly tarball no local data for quick-format-unescaped@https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz. Extracting by manifest.
+111 silly tarball no local data for process-warning@https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz. Extracting by manifest.
+112 silly tarball no local data for pino-std-serializers@https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz. Extracting by manifest.
+113 silly tarball no local data for pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz. Extracting by manifest.
+114 silly tarball no local data for pino@https://registry.npmjs.org/pino/-/pino-10.4.0.tgz. Extracting by manifest.
+115 silly tarball no local data for on-exit-leak-free@https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz. Extracting by manifest.
+116 silly tarball no local data for light-my-request@https://registry.npmjs.org/light-my-request/-/light-my-request-6.8.4.tgz. Extracting by manifest.
+117 silly tarball no local data for json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz. Extracting by manifest.
+118 silly tarball no local data for json-schema-ref-resolver@https://registry.npmjs.org/json-schema-ref-resolver/-/json-schema-ref-resolver-3.0.1.tgz. Extracting by manifest.
+119 silly tarball no local data for ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.5.0.tgz. Extracting by manifest.
+120 silly tarball no local data for find-my-way@https://registry.npmjs.org/find-my-way/-/find-my-way-9.11.0.tgz. Extracting by manifest.
+121 silly tarball no local data for fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.5.tgz. Extracting by manifest.
+122 silly tarball no local data for fastify@https://registry.npmjs.org/fastify/-/fastify-5.12.10.tgz. Extracting by manifest.
+123 silly tarball no local data for fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-4.2.4.tgz. Extracting by manifest.
+124 silly tarball no local data for fast-querystring@https://registry.npmjs.org/fast-querystring/-/fast-querystring-1.1.2.tgz. Extracting by manifest.
+125 silly tarball no local data for fast-json-stringify@https://registry.npmjs.org/fast-json-stringify/-/fast-json-stringify-7.4.3.tgz. Extracting by manifest.
+126 silly tarball no local data for fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz. Extracting by manifest.
+127 silly tarball no local data for fast-decode-uri-component@https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz. Extracting by manifest.
+128 silly tarball no local data for dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz. Extracting by manifest.
+129 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-2.0.2.tgz. Extracting by manifest.
+130 silly tarball no local data for avvio@https://registry.npmjs.org/avvio/-/avvio-9.3.1.tgz. Extracting by manifest.
+131 silly tarball no local data for atomic-sleep@https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz. Extracting by manifest.
+132 silly tarball no local data for ajv-formats@https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz. Extracting by manifest.
+133 silly tarball no local data for ajv@https://registry.npmjs.org/ajv/-/ajv-8.21.0.tgz. Extracting by manifest.
+134 silly tarball no local data for abstract-logging@https://registry.npmjs.org/abstract-logging/-/abstract-logging-2.0.1.tgz. Extracting by manifest.
+135 silly tarball no local data for @pinojs/redact@https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz. Extracting by manifest.
+136 silly tarball no local data for @fastify/proxy-addr@https://registry.npmjs.org/@fastify/proxy-addr/-/proxy-addr-5.1.3.tgz. Extracting by manifest.
+137 silly tarball no local data for @fastify/merge-json-schemas@https://registry.npmjs.org/@fastify/merge-json-schemas/-/merge-json-schemas-0.2.2.tgz. Extracting by manifest.
+138 silly tarball no local data for @fastify/forwarded@https://registry.npmjs.org/@fastify/forwarded/-/forwarded-3.1.2.tgz. Extracting by manifest.
+139 silly tarball no local data for @fastify/fast-json-stringify-compiler@https://registry.npmjs.org/@fastify/fast-json-stringify-compiler/-/fast-json-stringify-compiler-5.2.0.tgz. Extracting by manifest.
+140 silly tarball no local data for @fastify/error@https://registry.npmjs.org/@fastify/error/-/error-4.3.0.tgz. Extracting by manifest.
+141 silly tarball no local data for @fastify/deepmerge@https://registry.npmjs.org/@fastify/deepmerge/-/deepmerge-3.2.4.tgz. Extracting by manifest.
+142 silly tarball no local data for @fastify/ajv-compiler@https://registry.npmjs.org/@fastify/ajv-compiler/-/ajv-compiler-4.0.9.tgz. Extracting by manifest.
+143 silly tarball no local data for fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz. Extracting by manifest.
+144 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 368ms
+145 silly audit report {}
+146 http fetch GET 200 https://registry.npmjs.org/toad-cache/-/toad-cache-3.7.4.tgz 490ms (cache miss)
+147 http fetch GET 200 https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 488ms (cache miss)
+148 http fetch GET 200 https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 484ms (cache miss)
+149 http fetch GET 200 https://registry.npmjs.org/abstract-logging/-/abstract-logging-2.0.1.tgz 476ms (cache miss)
+150 http fetch GET 200 https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 488ms (cache miss)
+151 http fetch GET 200 https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 493ms (cache miss)
+152 http fetch GET 200 https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz 491ms (cache miss)
+153 http fetch GET 200 https://registry.npmjs.org/fastq/-/fastq-1.20.5.tgz 486ms (cache miss)
+154 http fetch GET 200 https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz 486ms (cache miss)
+155 http fetch GET 200 https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 485ms (cache miss)
+156 http fetch GET 200 https://registry.npmjs.org/rfdc/-/rfdc-1.4.1.tgz 503ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz 502ms (cache miss)
+158 http fetch GET 200 https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz 510ms (cache miss)
+159 http fetch GET 200 https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 510ms (cache miss)
+160 http fetch GET 200 https://registry.npmjs.org/fast-querystring/-/fast-querystring-1.1.2.tgz 526ms (cache miss)
+161 http fetch GET 200 https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-2.5.0.tgz 533ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-4.1.1.tgz 544ms (cache miss)
+163 http fetch GET 200 https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.2.tgz 543ms (cache miss)
+164 http fetch GET 200 https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 537ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-2.0.2.tgz 538ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 548ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/@fastify/forwarded/-/forwarded-3.1.2.tgz 546ms (cache miss)
+168 http fetch GET 200 https://registry.npmjs.org/@fastify/proxy-addr/-/proxy-addr-5.1.3.tgz 609ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz 624ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/secure-json-parse/-/secure-json-parse-4.1.1.tgz 636ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 631ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz 623ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz 624ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/json-schema-ref-resolver/-/json-schema-ref-resolver-3.0.1.tgz 643ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz 647ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/@fastify/ajv-compiler/-/ajv-compiler-4.0.9.tgz 650ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 675ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/@fastify/deepmerge/-/deepmerge-3.2.4.tgz 659ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/@fastify/fast-json-stringify-compiler/-/fast-json-stringify-compiler-5.2.0.tgz 663ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/@fastify/error/-/error-4.3.0.tgz 685ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/light-my-request/-/light-my-request-6.8.4.tgz 720ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/ret/-/ret-0.5.1.tgz 757ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz 788ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/@fastify/merge-json-schemas/-/merge-json-schemas-0.2.2.tgz 801ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.8.6.tgz 829ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/fast-uri/-/fast-uri-4.2.4.tgz 839ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz 862ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/avvio/-/avvio-9.3.1.tgz 870ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/find-my-way/-/find-my-way-9.11.0.tgz 941ms (cache miss)
+190 http fetch GET 200 https://registry.npmjs.org/fast-json-stringify/-/fast-json-stringify-7.4.3.tgz 952ms (cache miss)
+191 http fetch GET 200 https://registry.npmjs.org/pino/-/pino-10.4.0.tgz 1071ms (cache miss)
+192 http fetch GET 200 https://registry.npmjs.org/fastify/-/fastify-5.12.10.tgz 1226ms (cache miss)
+193 http fetch GET 200 https://registry.npmjs.org/ajv/-/ajv-8.21.0.tgz 1321ms (cache miss)
+194 silly ADD
+195 silly ADD
+196 silly ADD
+197 silly ADD node_modules/toad-cache
+198 silly ADD node_modules/thread-stream
+199 silly ADD node_modules/split2
+200 silly ADD node_modules/sonic-boom
+201 silly ADD node_modules/set-cookie-parser
+202 silly ADD node_modules/semver
+203 silly ADD node_modules/secure-json-parse
+204 silly ADD node_modules/safe-stable-stringify
+205 silly ADD node_modules/safe-regex2
+206 silly ADD node_modules/rfdc
+207 silly ADD node_modules/reusify
+208 silly ADD node_modules/ret
+209 silly ADD node_modules/require-from-string
+210 silly ADD node_modules/real-require
+211 silly ADD node_modules/quick-format-unescaped
+212 silly ADD node_modules/process-warning
+213 silly ADD node_modules/pino-std-serializers
+214 silly ADD node_modules/pino-abstract-transport
+215 silly ADD node_modules/pino
+216 silly ADD node_modules/on-exit-leak-free
+217 silly ADD node_modules/light-my-request
+218 silly ADD node_modules/json-schema-traverse
+219 silly ADD node_modules/json-schema-ref-resolver
+220 silly ADD node_modules/ipaddr.js
+221 silly ADD
+222 silly ADD node_modules/find-my-way
+223 silly ADD node_modules/fastq
+224 silly ADD node_modules/fastify
+225 silly ADD node_modules/fast-uri
+226 silly ADD node_modules/fast-querystring
+227 silly ADD node_modules/fast-json-stringify
+228 silly ADD node_modules/fast-deep-equal
+229 silly ADD node_modules/fast-decode-uri-component
+230 silly ADD
+231 silly ADD node_modules/dequal
+232 silly ADD node_modules/cookie
+233 silly ADD node_modules/avvio
+234 silly ADD node_modules/atomic-sleep
+235 silly ADD node_modules/ajv-formats
+236 silly ADD node_modules/ajv
+237 silly ADD node_modules/ajv/node_modules/fast-uri
+238 silly ADD node_modules/abstract-logging
+239 silly ADD
+240 silly ADD node_modules/@pinojs/redact
+241 silly ADD node_modules/@fastify/proxy-addr
+242 silly ADD node_modules/@fastify/merge-json-schemas
+243 silly ADD node_modules/@fastify/forwarded
+244 silly ADD node_modules/@fastify/fast-json-stringify-compiler
+245 silly ADD node_modules/@fastify/error
+246 silly ADD node_modules/@fastify/deepmerge
+247 silly ADD node_modules/@fastify/ajv-compiler
+248 silly ADD
+249 silly ADD
+250 silly ADD
+251 silly ADD
+252 silly ADD
+253 silly ADD
+254 silly ADD
+255 silly ADD
+256 silly ADD
+257 silly ADD
+258 silly ADD
+259 silly ADD
+260 silly ADD
+261 silly ADD
+262 silly ADD
+263 silly ADD
+264 silly ADD
+265 silly ADD
+266 silly ADD
+267 silly ADD
+268 silly ADD
+269 silly ADD
+270 silly ADD
+271 silly ADD
+272 silly ADD
+273 silly ADD
+274 verbose cwd /home/ubuntu
+275 verbose os Linux 7.0.0-1021-aws
+276 verbose node v22.24.0
+277 verbose npm  v10.9.9
+278 notice
+278 notice New [31mmajor[39m version of npm available! [31m10.9.9[39m -> [34m12.2.3[39m
+278 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v12.2.3[39m
+278 notice To update run: [4mnpm install -g npm@12.2.3[24m
+278 notice  { force: true, [Symbol(proc-log.meta)]: true }
+279 verbose exit 0
+280 info ok
